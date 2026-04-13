@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Inter:wght@400;500;600&family=Cinzel:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-bubble: "Comfortaa", cursive;
+  --font-cinzel: "Cinzel", serif;
+  --color-autumn-orange: #D35400;
+  --color-autumn-gold: #F39C12;
+  --color-autumn-brown: #5D4037;
+  --color-autumn-red: #A93226;
+  --color-autumn-cream: #FFFBF0;
+  --color-autumn-glow: rgba(243, 156, 18, 0.15);
+}
+
+.text-glow-gold {
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.8), 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+body {
+  background-color: var(--color-autumn-cream);
+  color: var(--color-autumn-brown);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.autumn-gradient {
+  background: linear-gradient(135deg, #D35400 0%, #F39C12 100%);
+}
+
+@keyframes golden-pulse {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.05); }
+}
+
+.golden-glow {
+  animation: golden-pulse 8s infinite ease-in-out;
+}
